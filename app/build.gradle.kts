@@ -19,6 +19,8 @@ repositories {
 }
 
 dependencies {
+    implementation("io.ktor:ktor-server-core:3.4.1")
+    implementation("io.ktor:ktor-server-netty:3.4.1")
     // Use JUnit Jupiter for testing.
     testImplementation(libs.junit.jupiter)
 
